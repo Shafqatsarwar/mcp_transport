@@ -1,0 +1,14 @@
+[project]
+name = "mcp-transport"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp>=1.13.0",
+    "mcp-server>=0.1.4",
+    "pydantic>=2.11.7",
+    "requests>=2.32.5",
+    "uvicorn>=0.35.0",
+]
